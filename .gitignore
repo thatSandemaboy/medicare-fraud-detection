@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+
+# Data (too large for git)
+data/raw/*.csv
+data/raw/*.parquet
+data/processed/*.csv
+data/processed/*.pkl
+*.pkl
+*.parquet
+
+# Models (large files)
+models/*.pt
+models/*.pth
+models/*.h5
+
+# Results (regeneratable)
+results/*.csv
+results/*.xlsx
+results/figures/*.png
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs
+logs/
+*.log
+
+# Secrets (never commit)
+.env
+secrets.yaml
+config/credentials.yaml
