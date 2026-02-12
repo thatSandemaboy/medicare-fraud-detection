@@ -27,7 +27,7 @@ This guide explains how to use the Medicare fraud detection model for investigat
 
 ```bash
 # Clone repository
-git clone https://github.com/YOUR_USERNAME/medicare-fraud-detection.git
+git clone https://github.com/thatSandemaboy/medicare-fraud-detection.git
 cd medicare-fraud-detection
 
 # Create virtual environment

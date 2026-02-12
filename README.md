@@ -28,7 +28,7 @@ The model identified **7 providers** in its top 67 anomalies who were **independ
 
 ```bash
 # Clone repository
-git clone https://github.com/YOUR_USERNAME/medicare-fraud-detection.git
+git clone https://github.com/thatSandemaboy/medicare-fraud-detection.git
 cd medicare-fraud-detection
 
 # Setup environment
