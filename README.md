@@ -2,6 +2,10 @@
 
 Graph-based anomaly detection for Medicare Part B billing data. Identifies suspicious billing patterns in skin substitutes and other high-fraud-risk services.
 
+## Portfolio Note
+
+This project is the strongest public technical/research anchor in this GitHub profile. It combines public healthcare data, graph construction, anomaly scoring, and validation against independent enforcement signals.
+
 ## Overview
 
 This tool uses graph neural networks to detect anomalous billing patterns in publicly available CMS data. Unlike traditional tabular analysis, graph-based methods reveal **coordinated fraud networks** — kickback rings, referral schemes, and geographic clusters that individual provider analysis would miss.
